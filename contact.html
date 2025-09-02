@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Contactez-Nous - École Regard d'Afrique Academy</title>
+    <meta name="description" content="Contactez l'École Regard d'Afrique Academy. Retrouvez notre adresse, téléphone, email, horaires et un formulaire de contact.">
+
+    <!-- Other meta tags, fonts, icons, css links from template -->
+    <meta name="keywords" content="contact école kinshasa, adresse école, téléphone école, email école">
+    <meta property="og:title" content="Contactez-Nous - École Regard d'Afrique Academy">
+    <meta property="og:description" content="Contactez-nous via notre formulaire, par téléphone ou par email.">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Schema.org for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Ecole regard d'afrique Academy",
+      "alternateName": "École d'élites",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5, avenue du fleuve, Quartier Basoko, Commune de Ngaliema",
+        "addressLocality": "Kinshasa",
+        "addressCountry": "RDC"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+243-845-727-261",
+        "contactType": "customer service"
+      },
+      "url": "https://www.ecoleregardafrique.cd/",
+      "email": "contact@ecoleregardafrique.cd",
+      "slogan": "L’excellence internationale à votre portée !"
+    }
+    </script>
+</head>
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <i class='bx bxs-graduation'></i> Regard d'Afrique
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Accueil</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">À propos</a></li>
+                    <li class="nav__item nav__dropdown">
+                        <a href="programs.html" class="nav__link">Programmes <i class='bx bx-chevron-down'></i></a>
+                        <ul class="nav__dropdown-menu">
+                            <li><a href="program-maternelle.html" class="nav__dropdown-link">Maternelle</a></li>
+                            <li><a href="program-primaire.html" class="nav__dropdown-link">Primaire</a></li>
+                            <li><a href="program-secondaire.html" class="nav__dropdown-link">Secondaire</a></li>
+                            <li><a href="program-humanites.html" class="nav__dropdown-link">Humanités</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item"><a href="admissions.html" class="nav__link">Admissions</a></li>
+                    <li class="nav__item"><a href="school-life.html" class="nav__link">Vie scolaire</a></li>
+                    <li class="nav__item"><a href="testimonials.html" class="nav__link">Témoignages</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link active-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__actions">
+                <a href="admissions.html" class="button button--primary nav__button">S'inscrire</a>
+                <div class="nav__toggle" id="nav-toggle"><i class='bx bx-menu'></i></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== MAIN ==================== -->
+    <main class="main">
+        <!--==================== PAGE TITLE ====================-->
+        <section class="page-title-section section">
+            <div class="container">
+                <h1 class="page-title">Contactez-Nous</h1>
+                <p class="page-subtitle">Nous sommes à votre écoute.</p>
+            </div>
+            <div class="wave wave--bottom wave-to-gray"></div>
+        </section>
+
+        <!--==================== CONTACT INFO & FORM ====================-->
+        <section class="contact-section section">
+            <div class="container grid-two-col">
+                <div class="contact-form">
+                    <h2 class="section__title" style="text-align: left;">Envoyez-nous un message</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Votre nom</label>
+                            <input type="text" id="contact-name" placeholder="Ex: Jean Dupont" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Votre email</label>
+                            <input type="email" id="contact-email" placeholder="Ex: jean.dupont@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Votre message</label>
+                            <textarea id="contact-message" rows="6" placeholder="Votre question ou message ici..." required></textarea>
+                        </div>
+                        <button type="submit" class="button button--primary">Envoyer</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h2 class="section__title" style="text-align: left;">Nos Coordonnées</h2>
+                    <ul class="checklist">
+                        <li><i class='bx bxs-map-pin'></i> <strong>Adresse :</strong><br>5, avenue du fleuve, Q/Basoko, C/Ngaliema, Kinshasa/RDC</li>
+                        <li><i class='bx bxs-phone'></i> <strong>Téléphone :</strong><br>+243 845 727 261</li>
+                        <li><i class='bx bxl-whatsapp'></i> <strong>WhatsApp :</strong><br>+243 845 727 261</li>
+                        <li><i class='bx bxs-envelope'></i> <strong>Email :</strong><br>contact@ecoleregardafrique.cd</li>
+                        <li><i class='bx bxs-time-five'></i> <strong>Horaires :</strong><br>Lundi - Vendredi, 7h30 - 16h00</li>
+                    </ul>
+                    <div class="map-container" style="margin-top: 2rem;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.487856417128!2d15.26668181476069!3d-4.320499996950216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a3f9e0a0b0f7b%3A0x8b1c4b3b3b3b3b3b!2s5+Avenue+du+Fleuve%2C+Kinshasa%2C+RDC!5e0!3m2!1sfr!2sfr!4v1662556834581"
+                            width="100%" height="300" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div class="footer__section">
+                <h4 class="footer__title">École Regard d'Afrique</h4>
+                <p>"L’excellence internationale à votre portée !"</p>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Liens Rapides</h4>
+                <ul>
+                    <li><a href="about.html" class="footer__link">Notre Vision</a></li>
+                    <li><a href="admissions.html" class="footer__link">Processus d'admission</a></li>
+                    <li><a href="school-life.html" class="footer__link">Activités</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Contact</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Kinshasa, RDC</li>
+                    <li><i class='bx bxs-phone'></i> +243 845 727 261</li>
+                    <li><i class='bx bxs-envelope'></i> contact@...</li>
+                </ul>
+            </div>
+            <div class="footer__section">
+                <h4 class="footer__title">Suivez-nous</h4>
+                <div class="footer__socials">
+                    <a href="#" class="footer__social-link"><i class='bx bxl-facebook-square'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-instagram-alt'></i></a>
+                    <a href="#" class="footer__social-link"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__copy">
+            <p>&copy; 2024 École Regard d'Afrique Academy. Tous droits réservés.</p>
+            <p><a href="#privacy" class="footer__link">Politique de Confidentialité</a> | <a href="#terms" class="footer__link">Mentions Légales</a></p>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
